@@ -1,0 +1,36 @@
+{
+  "name": "face-recognition-emotion-detection",
+  "version": "1.0.0",
+  "description": "Real-time face recognition and emotion detection system using Python and OpenCV",
+  "main": "app.py",
+  "scripts": {
+    "start": "python app.py",
+    "test": "python test_bot.py",
+    "add-face": "python app.py --mode add_face",
+    "list-faces": "python app.py --mode list_faces",
+    "info": "python app.py --info"
+  },
+  "keywords": [
+    "face-recognition",
+    "emotion-detection",
+    "computer-vision",
+    "opencv",
+    "deepface",
+    "python",
+    "machine-learning",
+    "real-time"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/face-recognition-emotion-detection.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/face-recognition-emotion-detection/issues"
+  },
+  "homepage": "https://github.com/yourusername/face-recognition-emotion-detection#readme",
+  "engines": {
+    "python": ">=3.7"
+  }
+}
